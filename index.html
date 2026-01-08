@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamSave - Premium YouTube Video Downloader</title>
+    <meta name="description" content="Download YouTube videos in 4K, 1080p, and MP3 formats instantly. Fast, free, and secure video downloader tool.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-theme="light">
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                &#9658; <span>StreamSave</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#guide" class="nav-link">How to Use</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                    <span id="themeIcon">&#9789;</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="container">
+                <h1 class="hero-title">Download YouTube Videos<br><span style="color: var(--primary);">Fast & Free</span></h1>
+                <p class="hero-desc">Convert and download YouTube videos in MP4, MP3, and HD qualities instantly. No software installation required.</p>
+                
+                <div class="downloader-box">
+                    <form id="downloadForm" class="input-group">
+                        <input type="text" id="urlInput" class="url-input" placeholder="Paste YouTube link here..." autocomplete="off">
+                        <button type="submit" class="btn btn-primary">Start &rarr;</button>
+                    </form>
+                    <div id="errorMsg" class="error-msg">Please enter a valid YouTube URL.</div>
+
+                    <div id="loader" class="loading-spinner"></div>
+
+                    <div id="resultArea" class="result-area">
+                        <div class="video-card">
+                            <img src="https://via.placeholder.com/320x180/000000/FFFFFF?text=Video+Thumbnail" id="videoThumb" alt="Thumbnail" class="video-thumb">
+                            <div class="video-info">
+                                <h3 class="video-title" id="videoTitle">Amazing Nature - 4K Video Ultra HD</h3>
+                                <div class="video-meta">Duration: 12:34 • Source: YouTube</div>
+                                <div class="download-options">
+                                    <button class="dl-btn dl-mp4">Download 1080p (.mp4)</button>
+                                    <button class="dl-btn dl-mp4">Download 720p (.mp4)</button>
+                                    <button class="dl-btn dl-mp3">Extract Audio (.mp3)</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Why StreamSave?</h2>
+                <p class="section-subtitle">The most advanced online video downloader built for speed and quality.</p>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">&#9889;</div>
+                        <h3 class="feature-title">Lightning Fast</h3>
+                        <p class="feature-text">Our optimized servers ensure you get the fastest download speeds possible, saving you time.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">&#128274;</div>
+                        <h3 class="feature-title">100% Secure</h3>
+                        <p class="feature-text">No malware, no ads, and no data tracking. Your downloads are completely private and safe.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">&#128241;</div>
+                        <h3 class="feature-title">All Devices</h3>
+                        <p class="feature-text">Works perfectly on Windows, Mac, Android, and iPhone without installing any software.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="guide" class="steps">
+            <div class="container">
+                <h2 class="section-title">How to Download</h2>
+                <p class="section-subtitle">Get your favorite videos in 3 simple steps.</p>
+                
+                <div class="steps-container">
+                    <div class="step-item">
+                        <div class="step-num">1</div>
+                        <h3 class="step-title">Copy URL</h3>
+                        <p style="color: var(--text-muted);">Copy the video link from YouTube that you want to download.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">2</div>
+                        <h3 class="step-title">Paste & Click</h3>
+                        <p style="color: var(--text-muted);">Paste the link into the input box above and hit the "Start" button.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">3</div>
+                        <h3 class="step-title">Save File</h3>
+                        <p style="color: var(--text-muted);">Choose your preferred format and quality to start the download.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            Is this service free?
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes, StreamSave is 100% free to use. There are no hidden costs or subscription fees required to download videos.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            What video qualities are supported?
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>We support a wide range of qualities including 4K (2160p), 2K (1440p), Full HD (1080p), HD (720p), and standard SD qualities.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            Can I convert videos to MP3?
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Absolutely! You can easily extract audio from video files and save them as high-quality MP3 files (up to 320kbps).</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            Do I need to install an app?
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>No installation is required. StreamSave works entirely in your web browser, compatible with Chrome, Firefox, Safari, and Edge.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Have questions or found a bug? Send us a message.</p>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name</label>
+                            <input type="text" id="name" class="form-control" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea id="message" class="form-control" rows="5" required placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                    <div id="formSuccess" class="success-message">
+                        Message sent successfully! We will get back to you soon.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="footer-logo">StreamSave</a>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Copyright</a>
+                <a href="#">About</a>
+            </div>
+            <p class="copyright">&copy; 2025 StreamSave. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        &#8593;
+    </div>
+</body>
+</html>
